@@ -1,0 +1,2110 @@
+q~I)rT6dVFuXVKr?
+rubem.cerqueira@totvs.com.br
+
+TFDGEQ - BeS Empresas
+
+pcdxmwuyzwgtqnzf
+
+https://tdn.totvs.com/display/teces/BEGINCONTENT...ENDCONTENT
+
+TOTVS HTML Framework - O que preciso aprender?
+https://tdn.totvs.com/pages/viewpage.action?pageId=520125287
+
+xFunGetDir - Manipulação de Arquivos
+https://tdn.totvs.com/pages/viewpage.action?pageId=142812410
+https://tdn.totvs.com/pages/releaseview.action?pageId=655859360
+
+
+FwBulkInsert - 
+FwBulk - 
+FwFreeArray - 
+FWFreeObj - 
+TXmlManager - 
+ManualJob - 
+ShowHelpDlg - 
+
+FwAPIManager - 
+
+FwAlertError
+FwAlertInfo
+FwAlertSucces
+FwAlertWarning - 
+FwAlertHelp
+FwAlertYesNo
+FwAlertNoYes
+
+FWAlertError: Mostra uma mensagem com um círculo vermelho e um x no meio
+FWAlertExitPage: Mostra uma pergunta com 3 opções (Continuar editando, Salvar, Sair da Página)
+FWAlertHelp: Mostra uma mensagem de help e solução
+FWAlertInfo: Mensagem informativa com um círculo azul e um i no meio
+FWAlertNoYes: Mensagem que tem 2 opções (Não e Sim)
+FWAlertSuccess: Mostra uma mensagem com um círculo verde e um ícone de check
+FWAlertWarning: Mostra uma mensagem com um triângulo amarelo e uma exclamação no meio
+FWAlertYesNo: Mensagem que tem 2 opções (Sim e Não)
+
+
+FwFreeArray(aHeader)
+FwFreeObj(oBody)
+
+I18N
+
+- Curso de AdvPL WebServices é para desenvolver os portais ( ASP )
+
+CheckSX1
+
+
+Função para formato um valor para exportar para um arquivo .CSV                                                      
+PMSXFUNB.PRW
+ToXlsFormat
+
+
+SetMVValue
+RPOCUSTOMIZACAO
+
+- a opção que se  chama " Tracker Contabil ",  que pode ser usado para ver se um registo (processo) foi contabilizado
+
+- EventViewer ( EventInsert )
+- e-messenger
+- AppLinker - Mobile Protheus
+
+Central de Atualizaçao
+Central Colaborativa
+
+Gestão de Ambientes
+
+SmartERP
+https://tdn.totvs.com/display/public/PROT/SmartERP+Protheus
+
+TIR
+https://tdn.totvs.com/display/public/PROT/TIR+-+TOTVS+Interface+Robot
+
+TOTVS Discovery
+
+Code Analysis
+
+T-Reports
+
+https://www.totvs.com/espaco-legislacao/
+
+- Consultoria de Segementos
+  https://tdn.totvs.com/display/public/ConSeg/Consultoria+de+Segmentos+Home
+
+GetAdvFval 
+https://tdn.totvs.com/pages/releaseview.action?pageId=6814937
+
+
+
+aSize - Limpa e Zera o array de forma correta!
+aSize(aArray,0)
+
+aArray := FwFreeArray(aArray)
+aArray := NIL
+
+
+
+
+FwHaspMap
+
+FsTools
+FwSnowden
+
+Sniffer
+
+
+TXmlManager:XPathGetNodeValue
+
+
+TcGenQuery2
+FwPreparareStantement
+
+
+GetAdvFval
+https://tdn.totvs.com/pages/releaseview.action?pageId=6814937
+
+
+FWGetDialogSize(oMainWnd)
+
+
+SqlToTrb
+
+
+CFGXCNAB
+
+
+	
+	
+https://tdn.totvs.com/display/tec/Interface+SFTP
+
+
+
+
+Local GFEA0655Log 	:= GFEViewProc():New()
+
+
+tp.souza.luciano@totvs.com.br
+
+
+
+Classe TMKDateTime - Fonte TMKXFUNG.PRW
+
+
+
+
+SmartERP
+https://tdn.totvs.com/display/public/PROT/SmartERP+Protheus
+
+TIR
+https://tdn.totvs.com/display/public/PROT/TIR+-+TOTVS+Interface+Robot
+
+TOTVS Discovery
+
+Code Analysis
+
+T-Reports
+
+https://www.totvs.com/espaco-legislacao/
+
+- Consultoria de Segementos
+  https://tdn.totvs.com/display/public/ConSeg/Consultoria+de+Segmentos+Home
+
+
+
+FWVetByDic
+https://tdn.totvs.com/display/public/PROT/FWVetByDic
+
+
+
+FWAdapterBaseV2
+https://tdn.totvs.com/display/framework/09.+FWAdapterBaseV2
+
+
+
+https://mail.google.com/mail/u/0/?fs=1&to=jose.camilo@totvs.com.br,alexandre.bueno@totvs.com.br,&su=Acesso+de+Dev+no+Portal+de+API&tf=cm
+
+
+FWGetVarPublic
+
+
+
+http://tdninterno.totvs.com/
+https://tdn.totvs.com/display/FDI/Portal+de+Aceleradores
+https://tdn.totvs.com/pages/viewpage.action?pageId=465383509
+https://ti.totvs.com/api/
+https://devtdw.wpengine.com/
+
+aSaveArea := SaveArea1({"SF2","SD2"})
+RestArea1(aSaveArea)
+
+https://tdn.totvs.com/display/public/PROT/MbrChgLoop
+MbrChgLoop(.F.)
+
+https://tdn.totvs.com/display/framework/MPSysOpenQuery
+MpSysOpenQuery
+
+
+
+
+
+License Server Virtual - Visão desenvolvedor
+https://tdn.totvs.com/pages/viewpage.action?pageId=223919501
+
+https://tdn.totvs.com/display/TAF/Escopo
+
+Mapa de Integrações TOTVS X TAF
+https://tdn.totvs.com/pages/releaseview.action?pageId=212902253
+
+TAF PO-UI
+https://tdn.totvs.com/display/TAF/TAF+do+Futuro+-+Apoio+para+o+suporte
+https://tdn.totvs.com/pages/viewpage.action?pageId=528452172
+https://tdn.totvs.com/display/TAF/Painel+REINF
+
+https://www.youtube.com/watch?v=WBuIV5NROC8&list=PLXa8l0dq5zRkxpHqPKL7ZVYHt3urJ9VeM&index=25
+
+
+
+
+https://tdn.totvs.com/pages/viewpage.action?pageId=331851568
+https://tdn.totvs.com/pages/viewpage.action?pageId=465383509
+https://devtdw.wpengine.com/
+https://lucid.app/documents#/documents?folder_id=home&browser=icon
+https://tdn.totvs.com/display/FDI/Portal+de+Aceleradores
+https://tdn.totvs.com/pages/releaseview.action?spaceKey=EC&title=Engenharia+Corporativa+Home
+https://ti.totvs.com/api/
+https://tdninterno.totvs.com/display/public/PROT/TOTVS+Linha+Protheus
+
+
+
+NextNumero
+
+
+https://tdn.totvs.com/pages/viewpage.action?pageId=527852596
+
+
+SELECT * INTO SX2030_20211123 FROM SX2030
+
+
+Efetuar SELECT no RECNO
+e depois percorrer pelo RECNO!!!!
+pelo indice no banco!
+
+
+
+https://tdn.totvs.com/display/framework/MPSysExecScalar
+https://tdn.totvs.com/display/framework/MPSysOpenQuery
+https://tdn.totvs.com/display/framework/FWPreparedStatement
+https://tdn.totvs.com/display/framework/FWExecStatement
+https://devforum.totvs.com.br/372-protheus---fwpreparedstatement
+
+
+
+wmic nic where netEnabled=true get name, speed
+
+select
+    schema_name(schema_id) as 'owner',
+    tabelas.name as 'tabela',
+    sum(partitions.rows) as 'linhas'
+from sys.tables as tabelas
+join sys.partitions as partitions on tabelas.object_id = partitions.object_id and partitions.index_id in (0,1)
+group by schema_name(schema_id), tabelas.name
+
+
+
+
+
+
+If  AtIsRotina( "FONTE" ) 
+	// -- mas ainda é melhor o  FWIsInStrack()
+EndIf
+
+EAI
+https://tdn.totvs.com/pages/viewpage.action?pageId=547234515
+https://tdn.totvs.com/pages/viewpage.action?pageId=552590004
+
+
+//===============================================================================================\\
+/*/{Protheus.doc} ConMyLink
+  ================================================================================================
+	@description   	Função de conexão com banco de dados externo ao protheus
+	@author         Erick Souza
+	@version    	1.0
+	@since          25/08/2015
+	@type function
+/*/
+//================================================================================================\\
+User Function ConMyLink()
+
+	If !Empty( Alltrim( cDBEnd ) ) .and. !Empty( Alltrim( cSrvEnd ) )
+		TCConType( cTypeCon )
+		nHndCon := TcLink(cDBEnd, cSrvEnd, nPorta)
+		If nHndCon < 0
+			ConOut(STRLOG005 + CRLF + cSrvEnd + CRLF + cDBEnd + CRLF + srt(nHndCon,4))
+			UserException(STRLOG005 + CRLF + cSrvEnd + CRLF + cDBEnd + CRLF + srt(nHndCon,4) )	// "Erro de conexão no banco de dados."
+		Else
+			lConnect := .T.
+		Endif
+	EndIf
+	
+	TCSetConn(nHndCon)	// Seta conexão como sendo do banco externo
+Return
+
+
+
+
+
+
+
+RM x PTH
+https://drive.google.com/drive/folders/1m6HZyRyoo0FzN2qZMgnDg7dhIG97gwGd
+
+
+Demonstration=BC1DZsYScYuQ8MOaTeuSeqSYz6I=
+
+
+
+
+FwGetArea
+FwREstArea
+
+
+cMsg := '<b>Negrito</b>'
+cMsg += '<br>'
+cMsg += '<i>Italico</i>'
+cMsg += '<br>'
+cMsg += '<font color="#FF00FF">Mensagem 2</font>'
+cMsg += '<br>'
+cMsg += '<font color="#0FFF00" size="20">Mensagem 2</font>'
+cMsg += '<br>'
+cMsg += '<font color="#0F0F00" size="50">Mensagem 3</font>'
+FWAlertYesNo( cMsg, 'Universo do Desenvolvedor' )
+FWAlertWarning( cMsg, 'Universo do Desenvolvedor' )
+FWAlertSuccess( cMsg, 'Universo do Desenvolvedor' )
+FWAlertNoYes( cMsg, 'Universo do Desenvolvedor' )
+FWAlertInfo( cMsg, 'Universo do Desenvolvedor' )
+FWAlertHelp( cMsg, 'Universo do Desenvolvedor' )
+FWAlertError( cMsg, 'Universo do Desenvolvedor' )
+
+
+
+
+
+//Funcao que abre as variaveis necessarias de cada empresa/filial
+////////////////////////////////////////////////////////////////////////
+
+CheckAut(cCodEmp+cCodFil)
+
+
+
+
+
+https://tdn.totvs.com/display/public/PROT/Stored+Procedures+-+Novo+gerenciador+de+pacotes
+https://tdn.totvs.com/pages/releaseview.action?spaceKey=EN&title=SPMANAGER+-+Novo+gerenciador+de+pacotes+de+stored+procedures
+
+Raiz Comunidades Engenharia SP Documentos Knowlegde_Week
+https://fluig.totvs.com/portal/p/10097/ecmnavigation?app_ecm_navigation_doc=6047230
+
+Consumo de Licença por demanda no REST do Protheus
+https://tdn.engpro.totvs.com.br/pages/viewpage.action?pageId=527852596
+
+
+
+https://tdn.totvs.com.br/display/framework/FWExecStatement
+
+
+https://tdn.totvs.com.br/display/PROT/Projeto+Estoque+e+Custo
+
+
+IW_MSGBOX
+
+
+CheckSX1
+NgChkSx1
+
+FormatIn
+
+
+LinkServer
+cQuery := "SELECT 	LACRE_OUTROS "
+cQuery += "FROM 	OPENQUERY(MECALUX2, 'SELECT P.LACRE_OUTROS FROM WMS_SORDER_ARCH S LEFT JOIN CUSTOM_PROD_EXP_ARCH P ON P.VISITA = S.ATTRIBUTE20 "
+cQuery += "WHERE 	S.SORDER_CODE = ''" + AllTrim(xSORDER_CODE) + "'' ')"
+cQuery := ChangeQuery(cQuery)
+
+
+Função ordenar um vetor conforme o dicionário para uso em, por exemplo, rotinas de MSExecAuto.
+https://tdn.totvs.com/display/framework/FWVetByDic
+
+FwGetArea
+FwRestArea
+
+
+Via VsCode
+SIGABMP( 5, ROTINA )
+https://tdn.totvs.com/display/framework/3.0+Como+invocar+uma+rotina+do+Microsiga+Protheus
+
+Consulta CNPJ e IE
+https://dfe-portal.svrs.rs.gov.br/Nfe/Ccc
+
+
+XX6 e XX7 - Catalogo de Personalizações
+
+
+A função WFTEST foi criada para ser utilizada como teste pontual do Workflow via SmartClient para validar
+https://tdn.totvs.com/display/PROT/WFTEST
+
+
+RetSqlCond
+RetSqlTab
+	cQryPd+= "SELECT DUA.*,DTC.DTC_NUMNFC,DTC.DTC_SERNFC, DTC.DTC_NFEID, DYD.DYD_DATAGD, DYD.DYD_INIAGD FROM " + RetSqlTab("DUA")
+	cQryPd += " INNER JOIN " + RetSqlTab("DT6") 
+	cQryPd += " ON DT6_FILDOC = DUA_FILDOC AND DT6_DOC = DUA_DOC AND DT6_SERIE = DUA_SERIE AND DT6.D_E_L_E_T_ <> '*' "
+	cQryPd += " INNER JOIN " + RetSqlTab("DTC") 
+	cQryPd += " ON DTC_FILDOC = DUA_FILDOC AND DTC_DOC = DUA_DOC AND DTC_SERIE = DUA_SERIE AND DTC.D_E_L_E_T_ <> '*' "
+	cQryPd += " LEFT OUTER JOIN " + RetSqlTab("DYD") 
+	cQryPd += " ON DYD_FILDOC = DT6_FILDOC AND DYD_DOC = DT6_DOC AND DYD_SERIE = DT6_SERIE AND DYD.D_E_L_E_T_ <> '*' "
+	cQryPd+= " WHERE " + RetSqlCond("DUA")
+	cQryPd+= " AND DUA_DATOCO >= '" + DToS(MV_PAR07) + "' AND DUA_DATOCO <= '" + DToS(MV_PAR08) + "' "
+	cQryPd+= iif( MV_PAR10==2," AND DUA_DATEDI =  ' ' ","" )
+	cQryPd+= " AND DT6_CLIREM = '" + DEC->DEC_CODCLI + "' AND DT6_LOJREM =  '" + DEC->DEC_LOJCLI + "' "
+	cQryPd+= " AND DUA_CODOCO NOT IN " + FormatIn(GETMV("MV_ZCODOCO"),";") // 23/02/2016 :  TSC852 - Willian Doerner - Filtrar códigos de ocorrências a não serem considerados na consulta através de parâmetro
+
+
+
+
+
+CriaTmpDb()   no lugar de  CriaTab()
+// Cria a Tabela Temporária
+If !InTransaction()
+	CriaTmpDb("",cTempCep,aEstruCep)
+
+
+
+
+
+
+
+If Len(GetSrcArray("FWTEMPORARYTABLE.PRW")) > 0 .And. !(InTransaction()
+
+
+
+
+aliasInDic("A1U")
+
+chave ouro MATA241 "30/06/2022"
+
+
+                                                                                                                                                                                                                                  
+
+
+
+//////////////////////////////////////////////////////////////
+Private _cTopAlias := "PROTHEUS"         //DEFINIÇAO DO SHEMA DE AMBIENTE ALIAS
+Private _cTopDB    := "MSSQL7"       //BANCO DE DADOS UTILIZADO
+Private _cTopSrv   := "192.168.10.150" //= IP DO SERVIDOR
+Private _cTopSrvN  := "192.168.10.150"
+Private cTopServer
+Private cTopAlias
+
+cTop         := GetPvProfString("SPED","TOPALIAS",_cTopAlias,GetAdv97())
+cTopData     := GetPvProfString("SPED","TOPDATABASE",_cTopDB,GetAdv97())
+cTopAlias    := cTopData + "/" + cTop              
+cTopServer   := GetPvProfString("SPED","TOPSERVER",_cTopSrv,GetAdv97())
+
+LjMsgRun("Conectando em " + cTopAlias + " " + cTopServer,,,)
+TCConType("TCPIP")                                          
+nCon := TCLINK(AllTrim(cTopAlias),AllTrim(cTopServer),7892)
+
+If nCon < 0
+     MsgStop("Erro conectando SPED: " + alltrim(Str(nCon)) + " - " + AllTrim(cTopAlias) + "-" + AllTrim(cTopServer))
+     Return .f.
+endif
+//////////////////////////////////////////////////////////////
+
+
+no VsCode
+SIGABPM( 5, U_FONTE )
+
+
+ShowHelpDlg
+
+
+//ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ?
+// Telemetria - Uso da classe FwCustomMetrics                   //
+// Metrica - setAverageMetric                                   //
+// Grava se este ambiente esta configurado com custo em partes  //
+//?ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ?
+If FWLibVersion() >= "20210628"
+	FWCustomMetrics():setAverageMetric(	"MATA330"/*cSubRoutine*/,;
+										"estoque-protheus_total-acessos-custo-partes_total" /*cIdMetric*/,;
+										1 /*nValue*/,;
+										/*dDateSend*/,;
+										/*nLapTime*/,;
+										"SIGACUSA"/*cRotina*/)
+EndIf
+
+
+
+		
+		
+TCSqlToArr
+https://tdn.totvs.com/display/tec/TCSqlToArr( "
+
+
+
+-FWCLEANTMPTABLES
+DELARQTMP
+FWTMPTABLES
+
+
+
+
+Foi substituído Delete <> '*' por Delete = ' ' 
+
+
+https://sempreju.com.br/principais-funcoes-de-datas/
+
+
+
+------------------
+//-------------------------------------------------------------------
+/*/{Protheus.doc} Fa380Filt
+Montagem do HELP no processo de transferencia
+@type  Static Function
+@author Vitor Duca
+@since 02/03/2020
+@version 1.0
+@return 
+/*/
+//-------------------------------------------------------------------
+static function Fa380Filt()
+	Local cMsg 		AS Character
+	Local cTitulo 	AS Character
+	Local aBtLinks 	AS Array
+
+	cTitulo  := "Ponto de Entrada F380FIL"
+	aBtLinks := ARRAY(2,2)
+
+	cMsg := "<font size='6' color='#0c9abe'><b>HELP - F380FIL</b></font><br/><br/>"
+
+	cMsg += "<font size='4' color='#444'><b>"+ "STR0092" +"</b></font><br/>"		//"Ocorrência"
+	cMsg += "<font size='4' color='#666'>"+ "STR0093" +"<br/>"					//"Verificamos que o filtro de usuário do ponto de entrada F380FIL está com sintaxe diferente de SQL, impossibilitando sua aplicação no processo atual."
+	cMsg += "<font size='4' color='#666'>"+ "STR0094" +"</font><br/>"				//"O processamento continuará normalmente sem a aplicação do filtro específico.
+	cMsg += "</font><br/><br/>"
+
+	cMsg += "<font size='4' color='#444'><b>"+ "STR0095" +"</b></font><br/>"		//"Solução"
+	cMsg += "<font size='4' color='#666'>"+ "STR0096" +"</font><br/><br/>"		//"Por favor, informe a área responsável para ajuste deste filtro."
+
+	cMsg += "<font size='4' color='#444'><b>"+ "STR0097" +"</b></font>"			//"Para maiores informações acesse:"
+	cMsg += "<br/><br/>"
+
+	aBtLinks[1,1] := "STR0098" 													//"Documentação do filtro de usuário da rotina de conciliação bancária"
+	aBtLinks[1,2] := "https://tdn.totvs.com/x/qVePI"
+
+	FinHelp(cTitulo, cMsg, aBtLinks, 300, 600)
+
+Return
+
+
+----------------------------------
+
+https://centraldeatendimento.totvs.com/hc/pt-br/articles/360036467093-MP-FRAME-TIPAGEM-FORTE
+
+
+https://centraldeatendimento.totvs.com/hc/pt-br/articles/360016461772-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-ADVPL-Fun%C3%A7%C3%B5es-classes-e-vari%C3%A1veis-de-propriedade-interna
+
+Baixar XML
+https://tdn.totvs.com/display/TSS/WebServices
+
+
+FwEmpTeste()
+
+
+
+https://brasilapi.com.br/docs
+
+
+https://tdn.totvs.com/pages/viewpage.action?pageId=528461210
+
+
+
+SELECT
+    B1_COD,
+    B1_DESC,
+    ISNULL(CAST(CAST(B1_X_OBS AS VARBINARY(8000)) AS VARCHAR(8000)),'') AS OBS
+FROM
+    SB1010 SB1
+
+Atualizar itens do pedido de venda quando troca a tabela de preco	
+https://tdn.totvs.com/pages/viewpage.action?pageId=433236058	
+
+
+
+SmartClient HTML  WebAgent086086583
+https://tdn.totvs.com/display/tec/WebApp+-+WebAgent
+
+
+DeleteObject(oNo)
+
+funções no fonte  WFSTD.PRW
+AsString( AArray )
+cFile := ChgFileExt( lower( cFile ), ".htm" )
+
+
+//Limpa arquivos temporarios .rel da pasta MV_RELT
+SpedCleRelt()
+
+
+CtbChkPar()
+
+
+
+[GENERAL]
+GETREMOTEERRORLOG=0 
+https://tdn.totvs.com/display/tec/Application+Server+-+Remote+Error+Log
+
+https://tdn.totvs.com/display/tec/PowerSchemeShowUpgradeSuggestion
+PowerSchemeShowUpgradeSuggestion
+
+https://tdn.totvs.com/display/tec/CanAcceptDebugger
+CanAcceptDebugger=0
+
+https://tdn.totvs.com/display/tec/LatencyLogMaxSize
+https://tdn.totvs.com/display/tec/LatencyPingInterval
+https://tdn.totvs.com/display/tec/LatencyLog
+latencylog=1
+atencyPingInterval
+LatencyLogMaxSize
+
+
+Observidade AppServer
+https://tdn.totvs.com/display/tec/Monitoramento
+https://tdn.totvs.com/pages/viewpage.action?pageId=552580370
+https://tdn.totvs.com/display/tec/MetricsRead
+https://tdn.totvs.com/pages/viewpage.action?pageId=550322617
+https://tdn.totvs.com/pages/viewpage.action?pageId=552580879
+https://tdn.totvs.com/pages/viewpage.action?pageId=552580433
+https://tdn.totvs.com/pages/viewpage.action?pageId=552581338
+
+https://tdn.totvs.com/display/tec/CanRunJobs
+irá ignorar todos os jobs configurados na seção [OnStart]
+
+CanAcceptLB
+https://tdn.totvs.com/display/tec/CanAcceptLB
+
+ManualJOB - mesmo comportamento do ONSTART
+https://tdn.totvs.com/display/tec/ManualJob
+
+[MONITOR]
+ENABLE=1
+
+
+lDefTop 	:= IfDefTopCTB() // verificar se pode executar query (TOPCONN)
+
+
+MsgInfo("O arquivo <strong>" + cArqPDF + "</strong>, possui <strong>" + Alltrim(Transform(nTamanho, "@KR999.999.999,99")) + " bytes</strong>", "Atenção")
+
+
+Static __lTopConn	:= IfDefTopCTB()
+
+
+PARAMTYPE 5 VAR cSvgCustom  AS CHARACTER    OPTIONAL DEFAULT ""
+
+
+Mudanca de comportamento da interface SIGAADV
+https://tdn.totvs.com/display/public/framework/Mudanca+de+comportamento+da+interface+SIGAADV
+Chave  ENABLENEWADV
+
+
+GFEXLOG - Classe GFELog
+
+
+
+__lMetric	:= FwLibVersion() >= "20210517"
+If __lMetric
+	cOnOff := Alltrim(ProcName()) + If(__lComisON, " - ON" , " - OFF")
+	__cFunBkp   := FunName()
+	__cFunMet	:= Iif(AllTrim(__cFunBkp)=='RPC',"RPCFINA440",__cFunBkp)
+
+	SetFunName(__cFunMet)
+	// Metrica de controle de acessos 
+   	FwCustomMetrics():setUniqueMetric(cOnOff, "financeiro-protheus_qtd-por-acesso_total", "1")
+	SetFunName(__cFunBkp)
+Endif
+//Metricas - Processamento - FIM
+If __lMetric .and. nRegProc > 0
+	//Metricas - Acessos a Compensação
+	__cFunBkp   := FunName()
+	__cFunMet	:= Iif(AllTrim(__cFunBkp)=='RPC',"RPCFINA440",__cFunBkp)
+	nFim := Seconds() - nInicio
+	nFim := nFim / nRegProc 
+
+	SetFunName(__cFunMet)
+	FwCustomMetrics():setAverageMetric(Alltrim(ProcName())+" - TempoGravacao", "financeiro-protheus_tempo-conclusão-processo_seconds", nFim)
+	SetFunName(__cFunBkp)
+Endif
+
+
+SELECT * FROM MP_CUSTOM_METRICS_EXP ORDER BY R_E_C_N_O_ DESC
+
+
+//Chamando o Query Analyzer
+ApQryAn()
+	
+	
+Gravação Assíncrona do Lsnumber.val
+https://tdn.totvs.com/pages/releaseview.action?pageId=601687141	
+AUTOSAVENUMBER=1
+	
+
+
+SetMVValue :: Função auxiliar à função Pergunte() para atualização das perguntas de relatório em tempo de execução.
+https://tdn.totvs.com/display/public/framework/SetMVValue
+
+
+lBaseTST  := Upper(Alltrim(FWGetTopInfo()[5]))  == "DBP12_TST"
+
+
+LicenseServer
+rotinas acessadas
+SELECT * FROM LS_TEMPTABLE_SUPPORT WHERE ls_data NOT LIKE '%12.1.27%'
+SELECT * FROM LS_TEMPTABLE_USER ORDER BY LS_USERID
+SELECT 
+      COUNT(R_E_C_N_O_ ) QTD, 
+      LS_ROUTINE, 
+      SUBSTRING(LS_DATE, 7,2) ||'/'|| SUBSTRING(LS_DATE, 5,2) ||'/'|| SUBSTRING(LS_DATE, 1, 4) LS_DATE,  
+      LS_USERID, 
+      LS_ERPVER 
+      --LS_TIME,      
+  FROM LS_TEMPTABLE_AUDIT   
+  wHERE 1=1
+    AND LS_ERPVER = '12.1.27' 
+    AND LS_USERID not in ( '000000', 'TOTVS dbAccess', '', 'TOTVS dbAccess                      ' ) 
+    AND LS_DATE > '20221001'
+    --AND LS_ROUTINE = 'AC_MONTAPD'
+  GROUP BY LS_ROUTINE  
+  
+  
+APP_MONITOR
+https://tdn.totvs.com/pages/viewpage.action?pageId=552580433
+https://tdn.totvs.com/pages/viewpage.action?pageId=552580370
+https://tdn.totvs.com/pages/viewpage.action?pageId=552580879
+https://tdn.totvs.com/pages/viewpage.action?pageId=550315259
+https://tdn.totvs.com/pages/viewpage.action?pageId=538506039
+
+
+User Function fTstErro()
+    Local lErro       := .F.
+    Local bError      := { |e| oError := e , Break( e ) }
+    Local bErrorBlock := ErrorBlock( bError )
+    Local oError      := NIL
+    Local cTeste      := ""
+
+    BEGIN SEQUENCE
+        cTeste += 1 // Forçar o erro //
+    RECOVER
+        lErro := .T.
+    END SEQUENCE 
+
+    ErrorBlock( bErrorBlock )
+
+    If lErro
+        ConOut(" Erro: " + oError:Description )
+    EndIf
+Return( lErro )
+
+User Function ROTINA()
+    Local bOldError As CodeBlock
+    Local cMSGError As Character
+    cMSGError := ""
+    bOldError := ErrorBlock( {|x| cMSGError := FVerIfErro(x) } )
+    BEGIN SEQUENCE
+         FWMsgRun(, {|oSay| sTATICfUNC() },"Aguarde...", "Carregando o dados ")
+    End Sequence
+	ErrorBlock(bOldError)
+    If !Empty(cMSGError)
+        DisarmTransaction()
+    EndIf
+Return
+Static Function FVerIfErro(e)
+    Local cTextoErro := ""
+    If e:gencode > 0
+        cTextoErro := "DESCRIPTION: " + e:DESCRIPTION + CRLF
+        cTextoErro += "ERRORSTACK:" + CRLF
+        cTextoErro += e:ERRORSTACK
+    EndIf
+Return cTextoErro
+
+
+
+
+TOTVS Broker
+gerando varios arquivos  *.log na pasta do Smartclient
+Tem que criar o arquivo TOTVS_BROKER_CG.ini na pasta do SmartClient e colocar a chave USER_LOG=0 dentro dele. Com isso, parou de criar os arquivos de logs
+
+Broker
+Instalação Services Windows
+https://tdn.totvs.com/display/public/LLOG/Balanceamento+de+carga+com+Totvs+Broker+para+Smartclient+Desktop+-+LGX
+
+Appserver_broker.exe -balance_smart_client_desktop –i
+Appserver_broker.exe -i  -balance_http
+
+  
+  
+
+https://github.com/Reketz/API-IBPT-PB
+   
+   
+   
+Function EntAtivTss()
+Return (SpedEntAtiv())
+//ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+//³Função para verificar se a empresa esta ativa ou não para o SPED NF-e³
+//ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ
+lEntAtiva := EntAtivTss()
+//Verifica se o serviço foi configurado - Somente o Adm pode configurar 
+If lInit .And. !lUsaColab
+	If (!ReadyTss() .Or. !ReadyTss(,2))
+		If PswAdmin( /*cUser*/, /*cPsw*/,RetCodUsr()) == 0
+			SpedNFeCFG()
+		Else
+			HelProg(,"FISTRFNFe")
+		EndIf
+	EndIf
+	lEntAtiva := EntAtivTss()		
+EndIf
+	
+	
+
+   
+   
+FWGETSerie()
+
+Pega dados do DbAcess
+TCGetInfo
+
+
+Anteriormente foi orientado sobre a necessidade do saneamento das ocorrências de CREATING ASSIGNED VARIABLE (28/10/23). Onde os ambientes de desenvolvimento deveriam ser configurados para exibir o WARNNING, quando esta situação ocorresse.
+Para ajudar neste processo, o time de Tecnologia fez uma nova implementação no Binário Harpia, onde será possível configurar que ao invés de ser dado um WARNNING seja gerado um ERROR, ficando assim, mais explícito esse tipo de ocorrência.
+
+[General]
+; Ativa a exibição da mensagem
+ADVPLVERBOSE=1
+; 0 - Mensagem é WARNING (padrão) ou 1- Gera Erro
+ADVPLVERBOSEASERROR=1    
+
+
+
+Local cTokenId  := FwGetIdLSV()// Utilizada para pegar o TokenId
+
+
+
+https://tdn.totvs.com/pages/releaseview.action?pageId=589788219
+DBCC SHOW_STATISTICS (SF1010, F1_DOC )
+UPDATE STATISTICS dbo.SF2010
+
+
+Projeto WhatsApp Free
+https://github.com/wppconnect-team/wppconnect-server
+
+
+API Brasil
+https://www.gov.br/conecta/catalogo/
+http://brasilapi.simplescontrole.com.br/
+https://github.com/BrasilAPI/BrasilAPI
+https://servicodados.ibge.gov.br/api/docs/localidades
+
+GIT :: Passos
+0) criar um  repositorio vazio no GITHUB
+1) ir para pasta onte tem todos os repositorio: CD C:\TOTVS\DWT\Clientes\GIT Fontes
+2) executar o seguinte comando:  git clone https://LSSOUZADWT@github.com/LSSOUZADWT/XXXXXXXXXXXX.git
+   onde o XXXXXX.GET  é o nome do  repositorio   .git   la no  GITHUB
+   vai criar uma pasta vazia
+3) coloca os fontes na pasta criada pelo  " git clone "
+4) abre o VSCode na pasta  criada
+5) 
+
+git config --global user.email "luciano.souza@dwtti.com.br"
+git config --global user.name "Servidor BRINDEC"
+git clone https://LSSOUZADWT@github.com/LSSOUZADWT/BRINDEC.git
+
+
+Tabela do  MILE
+XXJ010
+
+
+na seção do enviroment
+allowschdmultiinstances=0
+
+
+https://tdn.totvs.com/display/tec/InactiveTimeOutWarning
+Neste exemplo, foi definido o período máximo de inatividade em 5 minutos (=300 segundos) para todos os ambiente do servidor de aplicação, avisando o usuario após 4 minutos de inatividade (restando 60 segundos).
+[General]
+InactiveTimeOut=300
+InactiveTimeOutWarning=60
+
+
+Organizar  Execauto
+https://tdn.totvs.com/display/public/framework/FWVetByDic
+
+
+
+
+If lMsErroAuto
+   If IsBlind()
+      If IsTelnet()
+         VTDispFile(NomeAutoLog(),.t.)
+      Else
+         cString := MemoRead(NomeAutoLog())
+         Conout("Aviso de Erro:",cString)
+      EndIf
+   Else
+      MostraErro()
+   EndIf
+Else
+   MsgInfo("Operação realizada com sucesso","OK")
+EndIf
+
+
+Troca de DisarmTransaction() por RollBackDelTran() conforme recomendação do time de engenharia.
+
+
+
+API REST healthcheck
+https://tdn.totvs.com/pages/releaseview.action?pageId=539698449
+
+
+https://tdn.totvs.com/display/public/framework/FWMonitorMsg
+
+
+
+
+
+https://www.blogadvpl.com/criando-um-janela-de-multiplas-opcoes-para-retornar-o-resultado-em-um-campo/#page-content
+f_Opcoes
+
+
+
+FormatIn
+
+
+ShowHelpDlg
+
+
+
+Get-WmiObject win32_processor | Measure-Object -property LoadPercentage -Average | Select Average
+Get-Counter -Counter "\Processor(_Total)\% Processor Time" -Continuous
+get-counter -Counter "\Processor(_Total)\% Processor Time" -SampleInterval 1 -MaxSamples 5
+
+
+
+--
+USE [tempdb]
+GO
+DECLARE @maxWeight INTEGER
+SET @maxWeight = 1696190 
+IF @maxWeight >= (SELECT SUM(size) * 8 AS Tamanho FROM sys.databases DB INNER JOIN sys.master_files ON DB.database_id = sys.master_files.database_id WHERE DB.name = 'tempdb')   
+  
+  SELECT * from [DBP12_TST].[dbo].[A00010]
+  
+--
+USE [tempdb]
+GO
+DECLARE @maxWeight INTEGER
+SET @maxWeight = 1696190 
+IF @maxWeight >= (SELECT SUM(size) * 8 AS Tamanho FROM sys.databases DB INNER JOIN sys.master_files ON DB.database_id = sys.master_files.database_id WHERE DB.name = 'tempdb')   
+  
+  SELECT * from [DBP12_TST].[dbo].[A00010]
+
+USE [tempdb]
+GO
+sp_spaceused
+
+SELECT SUM(size) * 8 AS Tamanho FROM sys.databases DB INNER JOIN sys.master_files ON DB.database_id = sys.master_files.database_id WHERE DB.name =  'tempdb'
+  
+---->>>>  Usar essse
+USE [tempdb]
+GO
+DECLARE @maxWeight INTEGER
+SET @maxWeight = 1696190 
+IF (SELECT SUM(size) * 8 AS Tamanho FROM sys.databases DB INNER JOIN sys.master_files ON DB.database_id = sys.master_files.database_id WHERE DB.name = 'tempdb')  >  @maxWeight 
+  DBCC SHRINKDATABASE(N'tempdb' )
+
+
+
+LM COMÉRCIO LTDA                                                                                                                                                                                                                                                                        MAPA DE PEDIDOS NÃO ATENDIDOS                                                    EMISSÃO: 15/02/2023           HORA: 15:07:34
+
+  
+  
+ 
+
+
+
+
+Saber se   NAO  está pela interface- opçoes
+!Used() == .T.
+oMainWindow = NIL
+__cInternet == "AUTOMATICO" 
+IsBlind()
+aLogAuto:= MostraErro('Null')
+VarInfo("aLogAuto",aLogAuto)
+
+https://dev.to/lssouzadwt
+
+
+
+
+Exclusão de Nota via  APSDU ou SQL
+--
+-- DELETE
+BEGIN TRANSACTION
+
+SELECT D_E_L_E_T_ , R_E_C_N_O_, * FROM SF2010 WHERE F2_DOC = '294905'                                -- UPDATE SF2010 SET D_E_L_E_T_  = '*', R_E_C_D_E_L_ = R_E_C_N_O_ WHERE F2_DOC = '294905'
+SELECT D_E_L_E_T_ , R_E_C_N_O_, D2_PEDIDO, * FROM SD2010 WHERE D2_DOC = '294905'                                -- UPDATE SD2010 SET D_E_L_E_T_  = '*', R_E_C_D_E_L_ = R_E_C_N_O_ WHERE D2_DOC = '294905'
+SELECT D_E_L_E_T_ , R_E_C_N_O_,* FROM SE1010 WHERE E1_NUM  = '294905'                               -- UPDATE SE1010 SET D_E_L_E_T_  = '*', R_E_C_D_E_L_ = R_E_C_N_O_ WHERE E1_NUM = '294905'
+SELECT D_E_L_E_T_ , R_E_C_N_O_,* FROM FKF010 WHERE FKF_IDDOC = '33de08a462ca45308DFDbb40b7100c84'   -- UPDATE FKF010 SET D_E_L_E_T_  = '*', R_E_C_D_E_L_ = R_E_C_N_O_ WHERE FKF_IDDOC = '33de08a462ca45308DFDbb40b7100c84'
+SELECT D_E_L_E_T_ , R_E_C_N_O_,* FROM FK7010 WHERE FK7_NUM = '294905'                               -- UPDATE FK7010 SET D_E_L_E_T_  = '*', R_E_C_D_E_L_ = R_E_C_N_O_ WHERE FK7_NUM = '294905'
+SELECT D_E_L_E_T_ , R_E_C_N_O_,* FROM CD2010 WHERE CD2_DOC  = '294905'                              -- UPDATE CD2010 SET D_E_L_E_T_  = '*', R_E_C_D_E_L_ = R_E_C_N_O_ WHERE CD2_DOC = '294905'
+SELECT D_E_L_E_T_ , R_E_C_N_O_,* FROM SC9010 WHERE C9_PEDIDO  = '248982'                            -- UPDATE SC9010 SET D_E_L_E_T_  = '*', R_E_C_D_E_L_ = R_E_C_N_O_ WHERE C9_PEDIDO  = '248982' 
+
+
+-- UPDATE F3_OBSERV = 'NF CANCELADA', F3_DTCANC = '20230105' 
+SELECT F3_OBSERV, F3_DTCANC, * FROM SF3010 WHERE F3_NFISCAL = '294905'                             -- UPDATE SF3010 SET F3_OBSERV= 'NF CANCELADA', F3_DTCANC = '20230105' WHERE F3_NFISCAL = '294905'
+-- UPDATE FT_OBSERV= 'NF CANCELADA', FT_DTCANC = '20230105' 
+SELECT FT_OBSERV, FT_DTCANC, * FROM SFT010 WHERE FT_NFISCAL = '294905'                             -- UPDATE SFT010 SET FT_OBSERV= 'NF CANCELADA', FT_DTCANC = '20230105' WHERE FT_NFISCAL = '294905'  
+-- UPDATE C5_LIBEROK = '', C5_NOTA = '', C5_SERIE = ''
+SELECT C5_LIBEROK, C5_NOTA, C5_SERIE, * FROM SC5010 WHERE C5_NOTA = '294905'					   -- UPDATE SC5010 SET C5_LIBEROK = '', C5_NOTA = '', C5_SERIE = '' WHERE C5_NOTA = '294905'
+-- UPDATE C6_QTDENT = 0, C6_QTDENT2 = 0, C6_NOTA = '', C6_SERIE = '', C6_DATFAT = ''                
+SELECT C6_QTDENT, C6_QTDENT2, C6_NOTA, C6_SERIE, C6_DATFAT, * FROM SC6010 WHERE C6_NOTA = '294905' 
+-- UPDATE SC6010 SET C6_QTDENT = 0, C6_QTDENT2 = 0, C6_NOTA = '', C6_SERIE = '', C6_DATFAT = '' WHERE C6_NOTA = '294905'
+
+COMMIT
+END TRANSACTION 
+--
+
+ROLLBACK
+
+SELECT * FROM SPED050 (NOLOCK) S WHERE S.DOC_ID = '294905'
+SELECT TOP 1 * FROM SPED054  (NOLOCK) WHERE NFE_ID LIKE '%294905%' 
+SELECT TOP 1 * FROM SPED052  (NOLOCK)  WHERE NFE_ID LIKE '%294905%'
+
+---------------------------------------------------------------------------------------------------------------------------
+
+Verifica a Existencia de Variavel de Memoria
+If Function IsMemVar( cVar )
+
+
+Obtem e Retorna o Conteudo de uma Variavel de Memoria
+Function GetMemVar( cVar , lInitPad , cLado )
+
+Atualiza conteudo da Variavel de Memoria
+Function SetMemVar(		cVar			,;	//Variavel de Memoria a ser Setada.
+						uSetValue		,;	//Conteudo a ser Setado.
+						lSetOwnerPrvt	,;	//Se cria em uma instancia superior caso nao exista.
+						lForceSetOwner	,;	//Se forca a criacao em uma instancia acima
+						lRetLastValue	,;	//Se retorna o valor anterior.
+						lInitPad		,;	//Se utiliza o Inicializador padrao em GetMemVar().
+						cLado			 ;	//Lado para o Inicializador padrao para FieldType <=>"C".
+
+
+
+FormatIn
+
+
+
+______________________
+
+Engenharia Protheus - GCAD-SP
+Token de migração dos dicionário para banco	
+Informamos que em razão da necessidade de migração dos Licenses Servers da Engenharia Protheus para novos servidores, os tokens utilizados para a migração de dicionário para o banco de dados sofreram atualização.
+Abaixo segue a lista dos novos tokens conforme servidor e porta utilizada:
+
+Servidor: licensedev.engpro.totvs.com.br
+Porta: 8850 - 9B06AA48BB15AAC69238ECBEB61F25464DCFE2671090D56A5502CD14E1D245B8
+Porta: 8009 - 8263770CA3FF56BBF83BDBB7D4DCC492D6ADE9EF6ED3759F10C98A80E2294B43
+Porta 8003 - 97EE394F6970E00B522B93D20E6D4EC52077055A0FBD4610DB8E484CDB6CD391
+
+Servidor: licensedba.engpro.totvs.com.br
+Porta: 5555 -
+8FD1A1919C296EBD967C01C1052622730696A26C585D94D755F9BB518322AB15
+__________________________
+
+
+MV_FWAPP04
+
+
+
+https://github.com/saulogm/advpl-excel/blob/master/src/YEXCEL.prw
+
+
+
+openssl.exe genrsa -out api.wiwibom.com.br.key 2048
+
+
+https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzAzYzEzNDUtNmE3ZS00ZjE2LWJkNTctNjNmMjlmYTdjNjYx%40thread.v2/0?context=%7b%22Tid%22%3a%22ff808012-8eb4-4f06-a0d6-1b5cfb2e98da%22%2c%22Oid%22%3a%224506d520-fd59-4166-b813-4b9d1779adec%22%7d
+
+https://build.tech.totvs.com.br/smartclient/harpia/builds/20.3.1.3/
+
+
+SELECT TOP 10 
+ISNULL(CAST(CAST(XML_ERP AS VARBINARY(MAX)) AS VARCHAR(MAX)),''),
+ISNULL(CAST(CAST(XML_SIG AS VARBINARY(MAX)) AS VARCHAR(MAX)),''), *
+ FROM SPED050
+ 
+__SETCENTURY("ON")
+Set( _SET_DATEFORMAT, "mm/dd/yyyy" ) 
+	
+
+
+
+If ApOleClient( 'MsExcel' )
+	oOpenExcel := MsExcel():New()
+	oOpenExcel:SetVisible(.T.)
+	If !oOpenExcel:WorkBooks:Open(cNomeArquivo + GetTempPath())
+		MsgInfo("Caso o arquivo .XML nao abrir automaticamente, favor verificar no caminho: " + cNomeArquivo + GetTempPath(),"Excel")
+	EndIf
+Else
+	MsgInfo("Excel não instalado. Arquivo: " + cNomeArquivo + GetTempPath(),"Excel")
+Endif
+
+FreeObj (oOpenExcel)
+			
+			
+__CopyFile
+GetRemoteType
+
+VTMONITOR 
+VTDEBUG 
+AVTMONITOR 
+https://microsan.wordpress.com/2018/10/25/degubar-sigaacd-protheus-debug-coletor-de-dados/
+
+			
+			
+			
+https://tdn.totvs.com/pages/releaseview.action?pageId=662407381
+			
+			
+			
+https://www.youtube.com/watch?v=tmVH8LoqHAk
+
+
+
+
+retirar a validação no F1_DOC
+veririfcar o MV_BASEDEST
+copiar a TES
+
+excluir NF so se transmitir
+base HML - copia da PRD
+base TST / DEV - pode mxer a vontade
+
+
+
+Tabelas do SCHEDULE
+SELECT * FROM SCHDTSK S 
+SELECT * FROM SXH S2 
+SELECT * FROM SXI S3 
+SELECT * FROM XX0 X 
+SELECT * FROM XX1 X 
+SELECT * FROM XX2 X 
+SELECT * FROM XXB X2
+SELECT * FROM XXD X2  
+SELECT * FROM FWTSFWSCHD_SCHEDULE
+FWTSFWSCHDSMARTEXECUTE
+FWTSFWSCHDJOBS
+FWTSFWSCHDPRODUCAO
+
+--
+SELECT * INTO SCHDTSK_20240716  FROM SCHDTSK S 
+SELECT * INTO SXH_20240716  FROM SXH S2 
+SELECT * INTO SXI_20240716  FROM SXI S3 
+SELECT * INTO XX0_20240716  FROM XX0 X 
+SELECT * INTO XX1_20240716  FROM XX1 X 
+SELECT * INTO XX2_20240716  FROM XX2 X 
+SELECT * INTO XXB_20240716  FROM XXB X2
+SELECT * INTO XXD_20240716  FROM XXD X2  
+SELECT * INTO FWTSFWSCHDSMART_EXECUTE_20240716  FROM FWTSFWSCHDSMART_EXECUTE
+SELECT * INTO FWTSFWSCHD_JOBS_20240716  FROM FWTSFWSCHD_JOBS
+SELECT * INTO FWTSFWSCHD_PRODUCAO_20240716  FROM FWTSFWSCHD_PRODUCAO
+
+
+
+Alterar comissão
+SELECT S1.C5_VEND1, S1.C5_COMIS1, * FROM SC5010 S1 WHERE C5_NOTA = '303066' 
+SELECT S2.C6_COMIS1, * FROM SC6010 S2 WHERE C6_NUM = '258036'
+SELECT S3.D2_COMIS1, * FROM SD2010 S3 WHERE D2_PEDIDO = '258036'
+SELECT S4.F2_VEND1, * FROM SF2010 S4 WHERE F2_DOC = '303066'
+SELECT S5.E1_VEND1, S5.E1_COMIS1, * FROM SE1010 S5 WHERE E1_NUM = '303066'
+SELECT * FROM SE3010 S6 WHERE S6.E3_NUM  = '303066' --S6.E3_VEND = '000011'
+SELECT S7.A3_COMIS, * FROM SA3010 S7 WHERE S7.A3_COD IN ( '000011', '000032' ) 
+
+
+
+xMagHelpFis("Atenção...",cAlertCfop,cSolucCfop)
+
+
+
+License Server  
+LicenseServer
+https://tdn.totvs.com/pages/releaseview.action?pageId=601687141
+
+
+
+REST
+https://centraldeatendimento.totvs.com/hc/pt-br/articles/4410465974167-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-ADVPL-Abertura-de-ambiente-em-Web-Service
+https://tdn.totvs.com/display/public/framework/Entendendo+as+novidades+do+REST
+https://centraldeatendimento.totvs.com/hc/pt-br/articles/360023098671-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-ADVPL-Incluir-registros-utilizando-as-APIs
+https://centraldeatendimento.totvs.com/hc/pt-br/articles/360020389552-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-ADVPL-Obter-IP-via-Rest
+
+
+STATIC cRelacPri	:= ""
+STATIC lUseBulk     := TCGetBuild()  >= "20181212" .and. FwLibVersion() >= "20201009"
+
+
+
+//Valida a data da LIB para utilização na Telemetria
+If FatLibMetric()
+	//Telemetria - Itens contidos nas Notas Fiscais de Saída
+	FwCustomMetrics():setAverageMetric("MATA461", "faturamento-protheus_media-itens-nota-saida_average", nTotItens, /*dDateSend*/, /*nLapTime*/,"MATA461")
+EndIf
+
+
+
+FWAToS(xDocID, ',')
+FWAToS(self:oModel:GetPrimaryKey(),"||")
+
+i18nConOut
+https://tdn.totvs.com/pages/viewpage.action?pageId=444596835
+
+
+Local lSchedule := ValType(cCodEmp) == "A" // Se é execuçao via Schedule
+If FwGetRunSchedule() .Or. __lBlind
+Local lSchedule		:= IsBlind()
+
+cAgend := FwSchdByFunction("FINI230O('"+cEmpAnt+"','"+cFilAnt+"')")
+//Somente cria o agendamento do schedule caso o mesmo ainda não exista
+If Empty(cAgend)
+	//Executa a cada 10 minutos
+	cPeriod := "D(Each(.T.);Day(1);EveryDay(.F.););Execs(0144);Interval(00:10);"
+	//(cFunction, cUserID, cParam, cPeriod, cTime, cEnv, cEmpFil, cStatus, dDate, nModule, aParamDef)
+	cAgend := FwInsSchedule("FINI230O('"+cEmpAnt+"','"+cFilAnt+"')", "000000",, cPeriod, "00:00", Upper(GetEnvServer()), cEmpAnt + "/" + cFilAnt + ";",;
+		SCHD_ACTIVE, Date(), 6, {cEmpAnt, cFilAnt})
+	If Empty(cAgend)
+		cMsgErro := STR0030   // "Não foi possível criar automaticamente o JOB de integração com o TCB."
+	EndIf
+EndIf
+
+
+	
+
+https://sempreju.com.br/principais-funcoes-de-datas/
+
+https://www.youtube.com/@RinaldoOliveira/videos
+
+
+
+Local cIdEnt := GetCfgEntidade()
+
+
+MSOpenTemp
+MSCloseTemp
+FWOpenTemp
+https://tdn.totvs.com/display/public/framework/FWOpenTemp
+
+
+https://acm.engpro.totvs.com.br/index.html
+
+____________________________________________________________________________________________________
+±±³Parametros³[ExpC1] - Titulo da Janela								  ³±±
+±±³			 ³[ExpC2] - Texto a ser mostrado na tela					  ³±±
+±±³			 ³[ExpC3] - Variavel passada com parametro @ para o GET		  ³±±
+±±³			 ³[ExpC4] - Nome do icone na Dll ativa 						  ³±±
+±±³			 ³[ExpB1] - Bloco de codigo com valid do GET 				  ³±±
+±±³			 ³[ExpC5] - Picture do GET 									  ³±±
+
+Function MsgGet2( cTitle, cText, uVar, cIcoFile, bValidGet, cPict )
+
+Local oDlg
+Local lOk	:= .f.
+Local oGet
+
+DEFAULT uVar	  := ""
+DEFAULT cText	  := ""
+DEFAULT cTitle   := STR0021 //"Atenção"
+DEFAULT bValidGet:= {||.T.}
+DEFAULT cIcoFile := "WATCH"
+DEFAULT cPict	  := ""
+
+DEFINE MSDIALOG oDlg FROM 10, 20 TO 18, 59.5 TITLE cTitle OF GetWndDefault()
+
+@ 0.4, 4 SAY cText OF oDlg SIZE 120, 20
+@ 2.2, 4 MSGET oGet VAR uVar SIZE 120, 10 OF oDlg PICTURE cPict
+oGet:bGotFocus := {|| oGet:SetPos(0)}
+oGet:Set3dLook()
+oGet:bValid := bValidGet
+
+@ 0.5, 1 ICON RESOURCE cIcoFile OF oDlg
+
+@ 4, 20 BUTTON STR0022 OF oDlg SIZE 35, 12 ; //"&Ok"
+	ACTION ( lOk := .T., oDlg:End() )
+
+@ 4, 29 BUTTON STR0023 OF oDlg SIZE 35, 12 ; //"&Cancela"
+	ACTION ( lOk := .F. , oDlg:End() ) CANCEL
+
+ACTIVATE MSDIALOG oDlg CENTERED
+
+Return lOk
+____________________________________________________________________________________________________
+
+
+
+FWLSEnable()
+FWEmpTeste()
+
+
+lInicializador := ExistIni( cCampo , .F.)
+If lInicializador
+	xConteudo := InitPad( GetSx3Cache(cCampo,"X3_RELACAO") , cCampo )
+		
+		
+		
+CriaSXE|LS_GetLicense|GetCountLicense|LS_|FwGetSXENum
+
+
+
+LS_GetID()
+If LS_GetTotal(7005)>=0
+	cJSon += FWJsonSerialize("health",.F.)
+Else
+	cJSon += FWJsonSerialize("fault",.F.)
+EndIf
+
+Static Function GetLSNum(cAlias, cCpoSx8, cAliasSX8, nOrdem, cFilSXE)
+
+	Local cRet, nRet
+	Local nSizeFil := 2
+
+	Local __SpecialKey	:= IIf (Type("SpecialKey") == Nil, Upper(GetSrvProfString("SpecialKey")), "")
+	Local __aKeys		:= {}
+
+	nOrdem := IIf(nOrdem == Nil, 1, nOrdem)
+
+	//Atualiza o conteúdo da filial
+	If FindFunction("FWSizeFilial")
+		nSizeFil := FWSizeFilial()
+	EndIf
+
+	If cAliasSX8 == Nil
+		cAliasSx8  :=   PadR(cFilSXE + Upper( X2Path(cAlias) ),48 + nSizeFil)
+	Else
+		cAliasSx8  :=   Upper( Padr(cAliasSx8, 48 + nSizeFil) )
+	EndIf
+
+	cRet := LS_GetNum(__SpecialKey + cAliasSX8 + cAlias)
+
+	If ( Empty(cRet) )
+		cRet := CriaSXE(cAlias, cCpoSX8, cAliasSX8, nOrdem, .T.)
+		nRet := LS_CreateNum(__SpecialKey + cAliasSx8 + cAlias, cRet)
+
+		If nRet < 0 .And. nRet != -12    // Chave Duplicada é -12
+			UserException(" Error On LS_CreateNum : " + Str(nRet, 4, 0))
+		EndIf
+
+		cRet := LS_GetNum(__SpecialKey + cAliasSX8 + cAlias)
+
+		If Empty(cRet)
+			UserException(" Error On GetLSNUM : Empty")
+		EndIf
+	EndIf
+
+	aAdd(__aKeys, { __SpecialKey + cAliasSX8 + cAlias, cRet, cAlias, cCpoSX8})
+
+	__lSX8 := .T.
+
+Return cRet
+
+
+aKey := GetLSKeys()
+
+
+
+/-------------------------------------------------------------------------------------
+/*/{Protheus.doc} SaveSchedule
+Função que grava os JOBs no Schedule
+@param aCompany, array, vetor com a lista de empresas ( selecionadas ou não )
+
+@author  Marcia Junko
+@since   16/06/2020
+/*/
+//-------------------------------------------------------------------------------------
+Static Function SaveSchedule( aCompany )
+	Local aJobs       := {'FWTECHFINJOB', 'RSKJOBCOMMAND', 'RSKJobBank'}
+	Local aSchdComp   := {}
+	Local aSM0        := {}
+	Local aSvAlias    := GetArea()
+	Local cAgend      := ""
+	Local cExecComp   := ""
+	Local cRecurrence := ""
+	Local cStatus     := ""
+	Local cTaskID     := ""
+	Local cTime       := ""
+	Local nAux        := 0
+	Local nItem       := 1
+	Local oDASchedule := Nil
+	Local oSched      := Nil
+
+	// Monta lista de empresas\filiais para execução do agendamento
+	aSM0 := FWLoadSM0()
+	For nItem := 1 To Len( aCompany )
+		IF aCompany[ nItem ][1]
+			nAux := Ascan( aSM0, {|x| x[1] == aCompany[ nItem ][2] } )
+			cExecComp += aSM0[ nAux ][1] + "/" + aSM0[ nAux ][2] + ";"
+		EndIf
+	Next
+
+	For nItem := 1 To Len( aJobs )
+		cRecurrence := 'A'
+		cTime       := '00:00'
+		cStatus     := SCHD_ACTIVE
+
+		If aJobs[ nItem ] == "RSKJOBCOMMAND"
+			cRecurrence := "D(Each(.T.);Day(1);EveryDay(.F.););Execs(288 );Interval(00:05);Discard;"
+		ElseIf aJobs[ nItem ] == "RSKJobBank"
+			cRecurrence := "D(Each(.T.);Day(1);EveryDay(.F.););Execs(1   );Interval(00:00);Discard;"
+			cTime := '22:00'
+		EndIf
+
+		cTaskID := FwSchdByFunction( aJobs[ nItem ] )
+		If !Empty( cTaskID )
+			oDASchedule := FWDASchedule():New()
+			oSched      := oDASchedule:getSchedule( cTaskID )
+			cRecurrence := oSched:getPeriod()
+			cTime       := oSched:getTime()
+			cStatus     := oSched:getStatus()
+
+			FWDelSchedule( cTaskID )
+		EndIf
+
+		cAgend := FwInsSchedule( aJobs[ nItem ], __cUserID, , cRecurrence, cTime, Upper( GetEnvServer() ), cExecComp, cStatus, Date(), 5, NIL )
+		If Empty( cAgend ) .Or. Empty( FWSchdEmpFil( cAgend ) )
+			FwLogMsg("INFO",, "RSKWIZARD", FunName(), "", "01", I18N( STR0093, { aJobs[ nItem ] } ), 0, 0, {}) //"Houve um problema na criação do schedule #1 de integração do TOTVS Mais Negócios."
+		EndIf
+	Next
+
+	RestArea( aSvAlias )
+
+	FWFreeArray( aSvAlias )
+	FWFreeArray( aJobs )
+	FWFreeArray( aSM0 )
+	FWFreeArray( aSchdComp )
+
+	FwFreeObj( oDASchedule )
+	FwFreeObj( oSched )
+Return
+
+
+A030PICTEL("A1_TEL")
+
+
+
+
+
+
+
+As tabelas SPED051, SPED053 e SPED055 são do TSS e exclusivas para armazenar dados da Nota fiscal de Serviço, modelo 56.
+
+Jandir
+O catálogo de personalização só lista user functions após elas serem chamadas pela função execblock
+
+
+
+
+Local lMVEECFat		:= SuperGetMv("MV_EECFAT") // Integracao SIGAEEC
+Local lUseOffBal	:= FindFunction( "RskIsActive" ) .And. RskIsActive() //Indica que utiliza a integração com o Mais Negócios
+Local lRskClrPB		:= FindFunction( "RskClrPedBalance" )
+
+
+//ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+//³Verifica o Fechamento do Estoque                                        ³
+//ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ
+If ( MVUlmes() >= dDataBase )
+	Help ( " ", 1, "FECHTO" )
+	lContinua := .F.
+EndIf
+//ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+//³Verifica o Fechamento do Fiscal                                         ³
+//ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ
+If ( !FisChkDt(dDataBase) )
+	lContinua := .F.
+EndIf
+	
+Static Function BrwLegend()
+Local oLegend  :=  FWLegend():New()
+
+	oLegend:Add("","BR_VERDE"   , STR0019 ) // Notas Fiscais Não Geradas
+	oLegend:Add("","BR_VERMELHO", STR0020 ) // Notas Fiscais Geradas
+	oLegend:Activate()
+	oLegend:View()
+	oLegend:DeActivate()
+
+Retur
+
+
+fBuscaCpo("SA1",1,xFilial("SA1")+xCodCli+xLojCli,"A1_NOME")
+
+	
+Legendas  SCHEDULE
+TSK_STATUS
+0 = "Aguardando execução"
+1 = "Em execução"
+2 = "Finalizada"
+3 = "Falhou"
+4 = "Permanente"
+5 = "Descartada"
+
+
+https://tdn.totvs.com.br/pages/releaseview.action?pageId=699820173	
+Implementação de Tabela Complementar de itens de NF para facilitar usuário quando criar campos customizados
+SD1 - Campo customizado
+
+
+MBrChgLoop(.F.) // Evita que a operação seja reiniciada pela mBrowse
+
+
+
+- atualizar o appserver
+- GetCodePage()
+- StringCodePage
+- AADD(aHeadRest,"Content-Type: application/json; charset=utf-8") 
+- NoAcento
+- FwCutOff
+
+
+
+
+MaTesInt(1,M->C7_OPER,cA120Forn,cA120Loj,"F",M->C7_PRODUTO,"C7_TES")                                
+
+
+
+
+user function stamp()
+  prepare environment empresa "01" filial "01"
+  TCCONfig("SETUSEROWSTAMP=ON")
+  TCCONfig("SETUSEROWINSDT=ON"
+  TCCONfig("SETAUTOSTAMP=ON")
+  TCConfig("SETAUTOINSDT=ON" )
+  TCRefresh("DA1010")
+  TCRefresh("DA0010")
+  DbSelectArea("DA1")
+  DbSelectArea("DA0")
+  TCCONfig("SETUSEROWSTAMP=OFF")
+  TCCONfig("SETAUTOSTAMP=OFF")
+  TCCONfig("SETUSEROWINSDT=ON"
+  TCConfig("SETAUTOINSDT=OFF" )
+return
+
+
+
+Para extrair a chave publica do seu certificado utilize o comando:
+openssl pkcs12 -in <filename.pfx> -clcerts -nokeys -out <clientcert.cer>
+Para extrair a chave pública da CA e intermediárias, utilize o comando:
+openssl pkcs12 -in <filename.pfx> -cacerts -nokeys -chain -out <cacerts.cer>
+
+
+
+net start w32time
+w32tm /config /update
+w32tm /resync /force
+net stop w32time
+
+
+
+ValToSQL
+https://tdn.totvs.com/pages/releaseview.action?pageId=6814752
+
+
+If GetVersao(.F.) < "12"
+
+UPDATE FNB010 SET S_T_A_M_P_ = GETUTCDATE()  WHERE R_E_C_N_O_ IN ( SELECT R_E_C_N_O_ FROM INSERTED );
+	  
+	  
+[General]
+InstallPath=E:\Totvs\Protheus_Producao\
+Segmento=UZHU=G62
+Serie===AV
+maxStringSize=500
+;
+;App_Environment=PRODUCAO
+;
+ConsoleLog=1 
+ConsoleMaxsize=10485760
+ConsoleFile=E:\Totvs\Protheus_Producao\Logs\appserver_jobs.log
+AsyncConsoleLog=0
+EchoConsoleLogDate=0
+ConsoleLogDate=0
+GetRemoteErrorLog=0 
+PowerSchemeShowUpgradeSuggestion=0
+CanRunJobx=1
+ErrorMaxSize=104857600
+
+
+
+((Get-WmiObject Win32_Process -Filter "name like '%smartclient.exe%' and commandline like '%U_AP_EIQORD2%'")).Terminate()
+((Get-WmiObject Win32_Process -Filter "name like '%smartclient.exe%' and commandline like '%U_GRDANFE2%'")).Terminate()
+((Get-WmiObject Win32_Process -Filter "name like '%smartclient.exe%' and commandline like '%U_GERADANFE%'")).Terminate()
+
+	
+Exclusão de nota fiscal	
+	UPDATE dbo.SF3010 SET F3_CODRSEF = ?,F3_DESCRET = ?,F3_PROTOC = ? WHERE R_E_C_N_O_ = ?
+	#1 [C] [101]
+	#2 [C] [Cancelamento de NF-ehomologado                                                                                                                                                                                                                           ]
+	#3 [C] [143240003585992]
+	#4 [R] [618252]
+	   
+	UPDATE dbo.SF2010 SET F2_STATUS = ? WHERE R_E_C_N_O_ = ?
+	#1 [C] [015]
+	#2 [R] [221838]
+
+	UPDATE dbo.SB2010 SET B2_QPEDVEN = ?,B2_USERLGA = ?,B2_DMOV = ?,B2_HMOV = ? WHERE R_E_C_N_O_ = ?
+	#1 [N] [4.000000]
+	#2 [C] [ 0#  4@< 10] 60; ]
+	#3 [D] [20240731]
+	#4 [C] [09:25:51]
+	#5 [R] [2430]
+
+	UPDATE dbo.SC5010 SET C5_LIBEROK = ?,C5_NOTA = ?,C5_SERIE = ?,C5_USERLGA = ? WHERE R_E_C_N_O_ = ?
+	#1 [C] [ ]
+	#2 [C] [         ]
+	#3 [C] [   ]
+	#4 [C] [ 0#  4@< 10] 60; ]
+	#5 [R] [207021]
+
+	UPDATE dbo.SC6010 SET C6_QTDENT = ?,C6_NOTA = ?,C6_DATFAT = ?,C6_SERIE = ? WHERE R_E_C_N_O_ = ?
+	#1 [N] [-4.000000]
+	#2 [C] [         ]
+	#3 [D] [        ]
+	#4 [C] [   ]
+	#5 [R] [485782]
+	
+Geração de uma nota ficcal	
+   1654	  0.021	OP_UPDATE [tISAMFile::Update]	UPDATE dbo.SD9010 SET D9_DTUSO = ?,D9_HORA = ?,D9_USUARIO = ? WHERE R_E_C_N_O_ = ?
+   1655	  0.000	...	-- Binded Parameters List --
+   1656	  0.000	...	#1 [D] [20240731]
+   1657	  0.000	...	#2 [C] [0941  ]
+   1658	  0.000	...	#3 [C] [dwt.luciano              ]
+   1659	  0.000	...	#4 [R] [49128294]
+	
+	
+
+	UPDATE dbo.SC9010 SET D_E_L_E_T_ = '*' ,R_E_C_D_E_L_ = R_E_C_N_O_ WHERE R_E_C_N_O_ = 1204889
+   
+   
+	
+	
+	
+	
+	
+	
+powershell
+((Get-WmiObject Win32_Process -Filter "name like '%smartclient.exe%' and commandline like '%U_AP_EIQORD2%'")).Terminate()
+((Get-WmiObject Win32_Process -Filter "name like '%smartclient.exe%' and commandline like '%U_GRDANFE2%'")).Terminate()
+((Get-WmiObject Win32_Process -Filter "name like '%smartclient.exe%' and commandline like '%U_GERADANFE%'")).Terminate()
+
+
+--
+SELECT CTK_ORIGEM, CTK_ROTINA, CTK_LP, CTK_LPSEQ, CTK_VLR01, CTK_KEY, CTK_TABORI, CTK_RECORI, CTK_RECDES, CTK_RECCV3, CTK.CTK_VLR01, 
+       CT2_ORIGEM, CT2_ROTINA, CT2_LP, CT2_SEQHIS, CT2_SEQLAN,CT2_VALOR, CT2_KEY, CT2.R_E_C_N_O_ CT2RECNO, CT2.CT2_VALOR, CT2.CT2_DC, 
+	   SE5.E5_NUMERO, SE5.E5_PREFIXO, SE5.E5_VALOR, SE5.E5_LA
+  FROM CTK010 CTK
+  LEFT JOIN CT2010 CT2 ON CTK.CTK_RECDES = CT2.R_E_C_N_O_ AND CT2.D_E_L_E_T_ = ' '  AND CTK.CTK_FILIAL = CT2.CT2_FILIAL AND CTK.D_E_L_E_T_ = ' '  AND CT2.CT2_DC <> '4'
+  INNER JOIN SE5010 SE5 ON SE5.R_E_C_N_O_ = CTK.CTK_RECORI AND CTK.CTK_TABORI = 'SE5'
+WHERE 1=1
+AND CTK.CTK_DATA = '20240826'
+AND CTK_ROTINA NOT IN ( 'CTBANFE', 'FINA050', 'CTBA500' ) 
+
+
+
+--
+select name, Stats_date(id, indid) DataAtualizacao
+
+from sysindexes
+
+where id = Object_id('SA3010')
+
+DBCC DBREINDEX ('SA3010')
+dbcc sqlperf(logspace)
+
+EXEC msdb.dbo.sp_send_dbmail
+@profile_name = 'SQLSERVER - Envio de E-Mail',
+@recipients = 'luciano.souza@dwtti.com.br',
+@body = 'Envio de emila pelo sQLSERVER',
+@subject = 'Envio de emila pelo sQLSERVER'
+
+
+select top 3 * from msdb.dbo.sysmail_event_log order by last_mod_date desc
+select top 3 sent_status, * from msdb.dbo.sysmail_mailitems order by send_request_date desc
+select top 3 * from msdb.dbo.sysmail_unsentitems
+
+
+
+$EmailFrom = "nfe@mahospitalar.com.br"
+$EmailTo = "luciano.souza@dwtti.com.br"
+$Subject = "Re-Iniciado o servioo do AppServer REST B2B"
+$Body = "Re-Iniciado o servioo do AppServer REST B2B"
+$SMTPServer = "smtp.office365.com"
+$SMTPClient = New-Object Net.Mail.SmtpClient($SmtpServer, 587)
+$SMTPClient.EnableSsl = $true
+$SMTPClient.Credentials = New-Object System.Net.NetworkCredential("nfe@mahospitalar.com.br", "VJN)~Wy5m+");
+$SMTPClient.Send($EmailFrom, $EmailTo, $Subject, $Body)
+
+
+
+
+
+http://www.blat.net/
+
+
+
+
+SELECT * FROM SYS_APP_PARAM where APP_PARAM = 'TypeEnvironment'
+
+
+
+
+
+Function ShowLog(cMemo)    
+
+
+iF dvencimento  < CTOD("22/02/2025")
+	cFatVenc  := STRZERO(dvencimento - CtoD("07/10/1997"),4)                    // Fator Vencimento - POSICAO DE 06 A 09
+ELSE
+	cFatVenc  := STRZERO(1000 + (dvencimento - CtoD("22/02/2025")),4)                    // Fator Vencimento - POSICAO DE 06 A 09
+ENDIF
+
+
+
+--
+SELECT COUNT(*) 'ANO  ->>  2021' FROM SZI010 (NOLOCK) WHERE ZI_DATA >= '2021-01-01T00:00' AND ZI_DATA <= '2021-12-31T23:59'
+SELECT COUNT(*) 'ANO  ->>  2022' FROM SZI010 (NOLOCK) WHERE ZI_DATA >= '2022-01-01T00:00' AND ZI_DATA <= '2022-12-31T23:59'
+SELECT COUNT(*) 'ANO  ->>  2023' FROM SZI010 (NOLOCK) WHERE ZI_DATA >= '2023-01-01T00:00' AND ZI_DATA <= '2023-12-31T23:59'
+SELECT COUNT(*) 'ANO  ->>  2024' FROM SZI010 (NOLOCK) WHERE ZI_DATA >= '2024-01-01T00:00' AND ZI_DATA <= '2024-12-31T23:59'
+SELECT COUNT(*) 'ANO  ->>  2025' FROM SZI010 (NOLOCK) WHERE ZI_DATA >= '2025-01-01T00:00' AND ZI_DATA <= '2025-12-31T23:59'
+
+
+
+--
+SELECT COUNT(*) FROM SZK010 SZK INNER JOIN SZI010 SZI ON SZI.ZI_IDAUVO = SZK.ZK_IDTASK AND SZI.D_E_L_E_T_  = ' ' AND ZI_DATA >= '2021-01-01T00:00' AND ZI_DATA <= '2021-12-31T00:00' WHERE SZK.D_E_L_E_T_  = ' ' 
+SELECT COUNT(*) FROM SZK010 SZK INNER JOIN SZI010 SZI ON SZI.ZI_IDAUVO = SZK.ZK_IDTASK AND SZI.D_E_L_E_T_  = ' ' AND ZI_DATA >= '2022-01-01T00:00' AND ZI_DATA <= '2022-12-31T00:00' WHERE SZK.D_E_L_E_T_  = ' ' 
+SELECT COUNT(*) FROM SZK010 SZK INNER JOIN SZI010 SZI ON SZI.ZI_IDAUVO = SZK.ZK_IDTASK AND SZI.D_E_L_E_T_  = ' ' AND ZI_DATA >= '2023-01-01T00:00' AND ZI_DATA <= '2023-12-31T00:00' WHERE SZK.D_E_L_E_T_  = ' ' 
+SELECT COUNT(*) FROM SZK010 SZK INNER JOIN SZI010 SZI ON SZI.ZI_IDAUVO = SZK.ZK_IDTASK AND SZI.D_E_L_E_T_  = ' ' AND ZI_DATA >= '2024-01-01T00:00' AND ZI_DATA <= '2024-12-31T00:00' WHERE SZK.D_E_L_E_T_  = ' ' 
+SELECT COUNT(*) FROM SZK010 SZK INNER JOIN SZI010 SZI ON SZI.ZI_IDAUVO = SZK.ZK_IDTASK AND SZI.D_E_L_E_T_  = ' ' AND ZI_DATA >= '2025-01-01T00:00' AND ZI_DATA <= '2025-12-31T00:00' WHERE SZK.D_E_L_E_T_  = ' ' 
+
+
+
+ SC5->(ColumnPos("C5_CATPV")) > 0 
+ 
+ 
+ 
+ fonte  FINA770 é um exemplo de uso do  MILE
+ 
+ 
+ 
+ MDF-3
+ SPED155
+ Tabela ERP  CC0
+ 
+ 
+ 
+ 
+ Tabelas  TIT - TOTVs Inteligencia Tributaria
+SELECT * FROM CJX010 c 
+SELECT * FROM CJY010 c 
+SELECT * FROM CJZ010 
+SELECT * FROM CK0010 
+--
+SELECT
+	SUM(CASE WHEN (FT_CTIPI <> ' ' OR FT_VALIPI > 0) THEN 1 ELSE 0 END ) AS TEMIPI,
+	SUM(CASE WHEN FT_TIPO = 'S' THEN 1 ELSE 0 END ) AS TEMISS,
+	SUM(CASE WHEN (FT_TIPO <> 'S' AND (FT_CLASFIS <> ' ' OR FT_VALICM > 0)) THEN 1 ELSE 0 END ) AS TEMICMS,
+	SUM(CASE WHEN (FT_VALPIS > 0 OR FT_VALCOF > 0 OR FT_VRETPIS > 0 OR FT_VRETCOF > 0) THEN 1 ELSE 0 END ) AS TEMPISCOF
+ FROM SFT010 FT
+INNER JOIN SF3010 F3 
+   ON F3.F3_FILIAL = FT.FT_FILIAL AND F3.F3_SERIE = FT.FT_SERIE AND F3.F3_NFISCAL = FT.FT_NFISCAL AND F3.F3_CLIEFOR = FT.FT_CLIEFOR AND F3.F3_LOJA = FT.FT_LOJA AND F3.F3_CFO = FT.FT_CFOP 
+  AND F3.F3_IDENTFT = FT.FT_IDENTF3 AND F3.F3_ENTRADA = FT.FT_ENTRADA AND F3.F3_ESPECIE = FT.FT_ESPECIE AND F3.F3_ALIQICM = FT.FT_ALIQICM AND F3.F3_DTCANC = ' '
+  AND F3.F3_CODRSEF NOT IN ('110', '204', '205', '301', '302', '303', '304', '305', '306', '102') AND F3.D_E_L_E_T_ = ' '
+WHERE FT_DTCANC = ' ' AND FT_ENTRADA BETWEEN '20240601' AND '20250627'
+	AND FT.FT_VALCONT > 0
+	AND (FT_CTIPI <> ' '
+		OR FT_VALIPI > 0
+		OR FT_TIPO = 'S'
+		OR (FT_TIPO <> 'S'
+			AND (FT_CLASFIS <> ' '
+				OR FT_VALICM > 0))
+		OR FT_VALPIS > 0
+		OR FT_VALCOF > 0
+		OR FT_VALCOF > 0
+		OR FT_VRETCOF > 0)
+	AND FT.D_E_L_E_T_ = ' '
+--
+SELECT
+	FT_FILIAL,
+	FT_ENTRADA,
+	FT_CLIEFOR,
+	FT_LOJA,
+	FT_ESTADO,
+	FT_TIPOMOV,
+	FT_CFOP,
+	FT_CTIPI,
+	FT_SERIE,
+	FT_NFISCAL,
+	FT_ITEM,
+	FT_PRODUTO,
+	FT_POSIPI,
+	FT_TIPO,
+	FT_VALIPI,
+	FT_VALCONT,
+	FT_ISENIPI,
+	FT_OUTRIPI,
+	FT_IPIOBS,
+	FT_CLASFIS,
+	FT_VALICM,
+	FT_ICMSRET,
+	FT_ISENICM,
+	FT_OUTRICM,
+	FT_OBSICM,
+	FT_VALPIS,
+	FT_VALCOF,
+	FT_EMISSAO,
+	FT_ALIQICM,
+	FT_BASEICM,
+	FT_ESPECIE,
+	FT_CODISS,
+	FT_RECISS,
+	FT_BRETPIS,
+	FT_BRETCOF,
+	FT_ARETPIS,
+	FT_ARETCOF,
+	FT_VRETPIS,
+	FT_VRETCOF,
+	FT_BASEPIS,
+	FT_BASECOF,
+	FT_ALIQPIS,
+	FT_ALIQCOF,
+	FT_VALPIS,
+	FT_VALCOF,
+	FT_CSTPIS,
+	FT_CSTCOF,
+	CASE
+		WHEN (FT_CTIPI <> :1
+		OR FT_VALIPI > :2) THEN 1
+		ELSE 0
+	END AS TEMIPI,
+	CASE
+		WHEN FT_TIPO = :3 THEN 1
+		ELSE 0
+	END AS TEMISS,
+	CASE
+		WHEN (FT_TIPO <> :4
+		AND (FT_CLASFIS <> :5
+		OR FT_VALICM > :6)) THEN 1
+		ELSE 0
+	END AS TEMICMS,
+	CASE
+		WHEN (FT_VALPIS > :7
+		OR FT_VALCOF > :8
+		OR FT_VRETPIS > :9
+		OR FT_VRETCOF > :10) THEN 1
+		ELSE 0
+	END AS TEMPISCOF
+FROM
+	SFT010 FT
+INNER JOIN SF3010 F3 ON
+	F3.F3_FILIAL = FT.FT_FILIAL
+	AND F3.F3_SERIE = FT.FT_SERIE
+	AND F3.F3_NFISCAL = FT.FT_NFISCAL
+	AND F3.F3_CLIEFOR = FT.FT_CLIEFOR
+	AND F3.F3_LOJA = FT.FT_LOJA
+	AND F3.F3_CFO = FT.FT_CFOP
+	AND F3.F3_IDENTFT = FT.FT_IDENTF3
+	AND F3.F3_ENTRADA = FT.FT_ENTRADA
+	AND F3.F3_ESPECIE = FT.FT_ESPECIE
+	AND F3.F3_ALIQICM = FT.FT_ALIQICM
+	AND F3.F3_DTCANC = :11
+	AND F3.F3_CODRSEF NOT IN (:12,:13,:14,:15,:16,:17,:18,:19,:20,:21)
+	AND F3.D_E_L_E_T_ = :22
+WHERE
+	FT_DTCANC = :23
+	AND FT_ENTRADA BETWEEN :24 AND :25
+	AND FT.FT_VALCONT > :26
+	AND (FT_CTIPI <> :27
+		OR FT_VALIPI > :28
+		OR FT_TIPO = :29
+		OR (FT_TIPO <> :30
+			AND (FT_CLASFIS <> :31
+				OR FT_VALICM > :32))
+		OR FT_VALPIS > :33
+		OR FT_VALCOF > :34
+		OR FT_VALCOF > :35
+		OR FT_VRETCOF > :36 )
+	AND FT.D_E_L_E_T_ = :37
+ORDER BY
+	FT.FT_TIPOMOV,
+	FT.FT_ENTRADA
+	
+	
+	
+	
+	
+
+
+MsgGet2( "Indique o numero correto para a tabela:" + calias, "Campo:"+cCposx8, @cNum, , , )
+
+
+
+
+
+
+
+
+/*/
+ÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜ
+±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±
+±±ÚÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄ¿±±
+±±³Fun‡…o	 ³ InitPad	³ Autor ³ Ary Medeiros		    ³ Data ³		  ³±±
+±±ÃÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄ´±±
+±±³Descri‡…o ³ Inicializa campo de acordo com formula pre-definida		  ³±±
+±±ÃÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´±±
+±±³Sintaxe e ³ InitPad(ExpC1) 											  ³±±
+±±ÃÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´±±
+±±³Parametros³ ExpC1 = Formula a ser executada							  ³±±
+±±ÃÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´±±
+±±³ Uso		 ³ Generico 												  ³±±
+±±ÀÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ±±
+±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±
+ßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßß
+/*/
+Function InitPad(xForm,cTitulo)
+
+Local bBlock:=ErrorBlock()
+Local bErro := errorBlock( { |e| InitErr(e) } )
+Local xRet
+
+DEFAULT cTitulo := X3Titulo()
+
+If STR0011$xForm //"FORMULA"
+	If !('"'$xForm)
+		xForm := Substr(xForm,1,8)+'"'+Substr(xForm,9,3)+'")'
+	EndIf
+EndIf
+
+BEGIN SEQUENCE
+xRet := &xForm
+End SEQUENCE
+ErrorBlock(bBlock)
+//If "FORMULA"$xForm
+If xRet == nil
+	HELP(" ",1,"INITERR",, cTitulo,4,2)
+EndIf
+//EndIf
+Return xRet
+
+/*/
+ÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜ
+±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±
+±±ÚÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄ¿±±
+±±³Fun‡…o	 ³ InitErr	³ Autor ³ Ary Medeiros			  ³ Data ³			  ³±±
+±±ÃÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄ´±±
+±±³Descri‡…o ³ Controle de Erro no Inicializador padrao						  ³±±
+±±ÃÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´±±
+±±³Sintaxe e ³ InitErr(ExpO1) 														  ³±±
+±±ÃÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´±±
+±±³Parametros³ ExpO1 = Objeto Error 												  ³±±
+±±ÃÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´±±
+±±³ Uso		 ³ Generico 																  ³±±
+±±ÀÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ±±
+±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±
+ßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßß
+/*/
+Function InitErr(e)
+If ( e:genCode == EG_ZERODIV )
+	Return (0)
+EndIf
+If (e:GenCode == EG_NOALIAS)
+	Chkfile(e:Operation)
+	Return
+EndIf
+If e:gencode > 0
+	Tone(3000,1)
+	HELP(" ",1,"INITERR",, X3Titulo(),4,2)
+	BREAK
+EndIf
+
+
+
+
+
+https://tdn.totvs.com/display/tec/xmlfvldsch
+Realiza a validação de um arquivo XML utilizando um XSD (XML Schema Definition).
+
+
+
+
+
+
+
+GdFieldGet
+GdFieldPos
+GdFieldPut
+
+
+
+
+
+
+CREATE GLOBAL TEMPORARY TABLE TSC01_7114951(DDATA CHAR(10) DEFAULT '          ' NULL, LOTE CHAR(6) DEFAULT '      ' NULL, SUBLOTE CHAR(3) DEFAULT '   ' NULL, DOC CHAR(6) DEFAULT '      ' NULL, DESCINC CHAR(120) DEFAULT '                                                                                                                        ' NULL, D_E_L_E_T_ CHAR(1) DEFAULT ' ' NOT NULL, R_E_C_N_O_ NUMBER DEFAULT 0.0 NOT NULL, R_E_C_D_E_L_ NUMBER DEFAULT 0.0 NOT NULL, CONSTRAINT TSC01_7114951_PK PRIMARY KEY (R_E_C_N_O_) ) ON COMMIT PRESERVE ROWS
+
+
+
+CREATE OR REPLACE TRIGGER TSC01_7114951_BIR
+BEFORE INSERT ON TSC01_7114951
+FOR EACH ROW
+BEGIN
+    SELECT TSC01_7114951_SEQ.NEXTVAL
+    INTO :new.R_E_C_N_O_
+    FROM dual;
+END;
+
+
+DeleteObject(oOk)
+
+
+
+	
+	
+cText := oGetPV:GetText("C5_CLIENTE")		
+		Endif
+
+		
+		
+
+
+Pasta Local em %APPDATA%\web-agent\closeheadlessbrw.ps1
+Get-CimInstance Win32_Process -Filter "Name = 'chrome.exe' AND CommandLine LIKE '%-headless%' AND CommandLine LIKE '%79549ADA-5488-498B-8777-127825858982%'" | %{Stop-Process $_.ProcessId}
+
+
+
+
+Gilson, tbm estou com esse problema, o campo USR_DTLOGON não é atualizado automaticamente, eu achei essa outra tabela que parece mais real…
+SELECT
+USRLG.USR_ID
+,USR.USR_CODIGO
+,USR.USR_NOME
+,USRLG.USR_DTLOGON
+,USR.USR_DTLOGON
+FROM SYS_USR_LOGIN USRLG
+INNER JOIN SYS_USR USR ON
+USRLG.USR_ID=USR.USR_ID
+WHERE USRLG.USR_DTLOGON>=‘20251002’		
+
+
+
+
+https://udesenv.com.br/post/data-gravadata
+
+
+
+Ma280Flock( cArquivo , lShowHelp , lQuitProgram ) )
+
+			
+			
+sca* dm:02/12/2026 size:>1  parent:E:\Siga\Protheus12\protheus_data\system
+
+
+
+
+MVCHANGE
+PE para SX1
+https://terminaldeinformacao.com/2024/12/26/como-ver-o-conteudo-dos-parametros-informados-por-um-usuario-no-protheus-ti-responde-0111/#google_vignette
+
+
+
+
+
+ Get-Counter '\PhysicalDisk(*)\Avg. Disk Queue Length'
+ 
+ 
+ 
+ 
+ pg_restore.exe --host "localhost" --port "5432" --username "postgres" --no-password --role "protheus" --dbname "protheus_moldar" --verbose "D:\\TOTVS\\Banco de Dados\\PROTHEUS_PRD_2026-03-23.backup"
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ FwAlertWarning( '<b>Quantidade total informada é maior que quantidade total da nota! <br><br><font color="#FF0000">Total já impresso/informada: " + cValToChar(nQtdImpressa)</font>')
+ 
+ 
+ 
+ 
+ aFwSX5 := FwGetSX5(cTabela)
+ 
+ 
