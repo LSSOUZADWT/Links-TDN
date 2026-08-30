@@ -2092,8 +2092,9 @@ https://terminaldeinformacao.com/2024/12/26/como-ver-o-conteudo-dos-parametros-i
  
  
  
- pg_restore.exe --host "localhost" --port "5432" --username "postgres" --no-password --role "protheus" --dbname "protheus_moldar" --verbose "D:\\TOTVS\\Banco de Dados\\PROTHEUS_PRD_2026-03-23.backup"
- 
+
+Validado com exito:
+pg_restore.exe --host "localhost" --port "5432" --username "totvs"  --dbname "PROTHEUS_HML" --verbose --table=a1o010 --clean "C:\POSTGRESQL\Backups\PROTHEUS_PRD_2026-08-29.backup"
  
  
  
