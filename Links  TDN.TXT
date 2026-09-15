@@ -2109,3 +2109,9 @@ pg_restore.exe --host "localhost" --port "5432" --username "totvs"  --dbname "PR
  aFwSX5 := FwGetSX5(cTabela)
  
  
+
+
+
+
+NFS-e Caxias HML
+https://nfsehomol.caxias.rs.gov.br/nfse/emissao/
