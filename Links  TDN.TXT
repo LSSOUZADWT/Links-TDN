@@ -2115,3 +2115,11 @@ pg_restore.exe --host "localhost" --port "5432" --username "totvs"  --dbname "PR
 
 NFS-e Caxias HML
 https://nfsehomol.caxias.rs.gov.br/nfse/emissao/
+
+
+
+
+https://centraldeatendimento.totvs.com/hc/pt-br/articles/56857214209427-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-Atualiza%C3%A7%C3%A3o-do-Reposit%C3%B3rio-RPO-do-TSS
+
+
+
