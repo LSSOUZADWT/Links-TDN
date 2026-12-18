@@ -2123,3 +2123,21 @@ https://centraldeatendimento.totvs.com/hc/pt-br/articles/56857214209427-Cross-Se
 
 
 
+
+
+enviar mensagem no Teams da DWT
+https://91b211788baf45ff9c5724189800db.19.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/10/workflows/6049ec599390468fb4f47663529e2613/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=xqSIQ6T3Vd35HUYqr-mfrNokRVIyJVjxSfCsZLdhVBY
+
+{
+    "type": "object",
+    "properties": {
+        "Text": {
+            "type": "string"
+        }
+    }
+}
+
+
+
+
+
